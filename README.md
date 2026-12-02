@@ -19,6 +19,3 @@ A full list of GitHub links in the book, and where each one lives in this reposi
 | [`case4/`](case4) | 18. Case Study 4: Simulating Societies | Generative-agents society simulation exercises | [DorotaMoravcikova/agentic-llm-course-excercises](https://github.com/DorotaMoravcikova/agentic-llm-course-excercises) (Apache-2.0) |
 | [`misc/`](misc) | 21 | Plotting script for mechanistic interpretability figure | This repo |
 
-Each copied directory has a `SOURCE.md` with the upstream URL, the exact commit that was copied, and the license. The copies are snapshots and are not kept in sync with upstream.
-
-The notebooks and `case3/` keep their original paths, because the printed book links to them directly.
